@@ -2,4 +2,4 @@
 # have the permalink/other configuration stored somewhere so you can access it in templates
 
 [site]
-url = "https://example.com/" # Access this like {{ .Config.site.url }}
+url = "https://zeozeozeo.github.io/trash-action-example" # Access this like {{ .Config.site.url }}
